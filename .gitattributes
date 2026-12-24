@@ -1,0 +1,9 @@
+# 保留课程配置、知识标注与源文件的原始字节，避免系统自动替换换行符。
+*.tsv -text
+*.json -text
+*.py -text
+*.md text eol=lf
+*.txt text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+*.zip binary
